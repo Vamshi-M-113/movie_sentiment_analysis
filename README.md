@@ -6,7 +6,7 @@ A Machine Learning web application that analyzes the **sentiment of movie review
 
 👉 **Try the live application:**
 
-[[Movie Sentiment Analyzer · Streamlit](https://moviesentimentanalysis-bppska8frgyyhbwb8acgnq.streamlit.app/)](https://moviesentimentanalysis-rhk68sfjcdu8dsbacid76i.streamlit.app/)
+https://moviesentimentanalysis-rhk68sfjcdu8dsbacid76i.streamlit.app/
 
 ## 📌 Project Overview
 
@@ -208,5 +208,5 @@ B.Tech Information Technology Graduate | Data Science & Machine Learning
 [Add your GitHub repository link here.](https://github.com/Vamshi-M-113/movie_sentiment_analysis)
 
 **Live Application:**
-[[Movie Sentiment Analyzer · Streamlit](https://moviesentimentanalysis-bppska8frgyyhbwb8acgnq.streamlit.app/)](https://moviesentimentanalysis-rhk68sfjcdu8dsbacid76i.streamlit.app/)
+https://moviesentimentanalysis-rhk68sfjcdu8dsbacid76i.streamlit.app/
 
